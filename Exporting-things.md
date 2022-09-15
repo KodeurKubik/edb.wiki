@@ -22,3 +22,19 @@ module.exports = {
     }
 }
 ```
+
+
+## Export an event
+
+**To export a command in the /commands folder, please use the following pattern**
+
+```js
+const { Client } = require("discord.js")
+
+/**
+ * @param {Client} client 
+ */
+module.exports = async (client) => { // put all the events parameters
+    // Your code here
+}
+```

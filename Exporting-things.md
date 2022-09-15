@@ -10,7 +10,7 @@ module.exports = {
         .setName('')
         .setDescription('')
     ,
-    guild: "ALL", // Put ALL for a general slash command or put an array of guild id's to create the command in specific guilds
+    guilds: "ALL", // Put ALL for a general slash command or put an array of guild id's to create the command in specific guilds
                 // guild: "ALL"
                 // guild: ['Guild Id 1', 'Guild Id 2', '...']
     /**

@@ -1,6 +1,3 @@
-# Exporting things
-
-
 ## Export a command
 
 **To export a command in the /commands folder, please use the following pattern**
